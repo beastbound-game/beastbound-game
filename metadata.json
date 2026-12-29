@@ -1,0 +1,6 @@
+{
+  "name": "HAUNTED: MONSTER CHASE",
+  "description": "A 3D endless runner through a moonlit ancient jungle chased by a giant supernatural monster. Dodge traps, collect golden coins, grab power-ups, and survive as long as possible.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
